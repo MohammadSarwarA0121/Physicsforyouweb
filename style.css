@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+
+}
+header {
+  background-color: #9595cd;
+}
+
+main {
+  background-color: #9191bd;
+  font-size: 20px;
+}
+
+footer {
+  background-color: #0eea0e;
+  font-size: 16px;
+}
+
+li {
+  display: inline-block;
+  font-size: 18px;
+}
+h1 {
+  text-align: center;
+  font-family: times new roman;
+  color: #140202;
+  font-size: 30px;
+}
+p {
+ line-height: 1.7;
+  font-size: 18px;
+}
